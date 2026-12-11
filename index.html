@@ -64,7 +64,7 @@ window.__fz=(function(){
   <a href="#yt">MV 播放</a>
   <a href="#news">新闻</a>
   <a href="#meta">口径</a>
-</div><div class="stamp">V 11.2.1(197) <i class="vst">正式版</i><span class="vdata"> · data 26.12.11(122)</span></div></div></nav>
+</div><div class="stamp">V 12.4.3(197) <i class="vst">正式版</i><span class="vdata"> · data 26.12.11(122)</span></div></div></nav>
 
 <div class="gfloat glass" id="gfloat" title="玻璃动感 0–160；导航不透明度 0%（纯折射）–50%（雾化玻璃）–100%（实心）">
   <span id="gtog" role="button" tabindex="0" aria-label="调节显示效果" title="调节显示效果"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2.8 6.4h8.1"/><path d="M15 6.4h2.2"/><circle cx="13.1" cy="6.4" r="2"/><path d="M2.8 13.6h2.4"/><path d="M9.3 13.6h7.9"/><circle cx="7.2" cy="13.6" r="2"/></svg></span>
@@ -647,7 +647,7 @@ window.__fz=(function(){
 
 </main>
 <footer>
-  <span>K-PULSE · V 11.2.1(197) <i class="vst">正式版</i> · 数据版本 data 26.12.11(122) · 玻璃拟态单文件看板 · 快照 2026-12-10 / 构建 2026-12-11 21:37 · <span class="clink" onclick="openChangelog&&openChangelog()">更新日志</span></span>
+  <span>K-PULSE · V 12.4.3(197) <i class="vst">正式版</i> · 数据版本 data 26.12.11(122) · 玻璃拟态单文件看板 · 快照 2026-12-10 / 构建 2026-12-11 21:37 · <span class="clink" onclick="openChangelog&&openChangelog()">更新日志</span></span>
   <span>
     <a href="https://zzl120111.github.io/kpop-daily-board/" target="_blank" rel="noopener"
        style="color:var(--tx3);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:1px">
@@ -3590,7 +3590,7 @@ function artistView(name){
 <div id="clog" aria-hidden="true">
   <div class="cbg" data-close></div>
   <div class="cpanel" role="dialog" aria-modal="true" aria-label="更新日志">
-    <div class="chead"><b>更新日志</b><span class="cver">V 11.2.1 <i class="cn">(197)</i> <i class="vst">正式版</i> · data 26.12.11(122)</span><div class="sp"></div>
+    <div class="chead"><b>更新日志</b><span class="cver">V 12.4.3 <i class="cn">(197)</i> <i class="vst">正式版</i> · data 26.12.11(122)</span><div class="sp"></div>
       <button class="cx" data-close aria-label="关闭" title="关闭"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3.4 3.4l7.2 7.2M10.6 3.4l-7.2 7.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div>
     <div class="cnote">时间取自每次构建的自检记录；早期版本未留存记录，只标日期。完整历史（v0.0.0 起）收在独立历史库，页面内联最近版本，更早的按需加载。</div>
     <div class="cchklog" id="clogChk"></div>
@@ -3603,7 +3603,7 @@ function artistView(name){
 </div>
 <script>
 (function(){
-  const CLOG = [{"ver": "11.2.1", "date": "2026-12-11 21:37:43", "items": ["[修复] 资料库在线上打开只剩「0 组」：嵌入页里 raw.githubusercontent 被浏览器拦掉（ERR_FAILED），原来只在本地/直连网络能取到；数据源改以 jsDelivr 为主、raw 降为备用", "[修复] 资料库数据源重建用了启动时的旧快照，晚到的资料库包不会进列表；改为每次重建都读当前包", "[修复] 资料库加载失败时静默停在 0 组；现在显示「加载中…」，12 秒超时后给「资料库未就绪 · 重试」", "[修复] 每次推送数据/台账后自动清 jsDelivr 缓存，避免 CDN 还发几小时前的旧包", "[新增] 资料库搜索框补回「搜索」按钮，回车与按钮都可触发筛选"], "stage": "正式版"}];
+  const CLOG = [{"ver": "12.4.3", "date": "2026-12-11 21:38:40", "items": ["[修复] 资料库在线上打开只剩「0 组」：嵌入页里 raw.githubusercontent 被浏览器拦掉（ERR_FAILED），原来只在本地/直连网络能取到；数据源改以 jsDelivr 为主、raw 降为备用", "[修复] 资料库数据源重建用了启动时的旧快照，晚到的资料库包不会进列表；改为每次重建都读当前包", "[修复] 资料库加载失败时静默停在 0 组；现在显示「加载中…」，12 秒超时后给「资料库未就绪 · 重试」", "[修复] 每次推送数据/台账后自动清 jsDelivr 缓存，避免 CDN 还发几小时前的旧包", "[新增] 资料库搜索框补回「搜索」按钮，回车与按钮都可触发筛选"], "stage": "正式版"}];
   const CHKL = [{"t": "2026-12-11 21:37:03", "n": 197, "s": "PASS", "ok": 117, "w": 0, "f": 0, "note": ""}, {"t": "2026-12-11 21:27:16", "n": 196, "s": "PASS", "ok": 117, "w": 0, "f": 0, "note": ""}, {"t": "2026-12-11 21:23:43", "n": 195, "s": "PASS", "ok": 117, "w": 0, "f": 0, "note": ""}, {"t": "2026-12-11 21:23:32", "n": 194, "s": "PASS", "ok": 117, "w": 0, "f": 0, "note": ""}, {"t": "2026-12-11 21:23:20", "n": 193, "s": "PASS", "ok": 115, "w": 1, "f": 0, "note": "上报通道不可达 HTTPError"}, {"t": "2026-12-11 21:23:18", "n": 193, "s": "PASS", "ok": 115, "w": 1, "f": 0, "note": "上报通道不可达 HTTPError"}, {"t": "2026-12-11 21:21:41", "n": 192, "s": "PASS", "ok": 117, "w": 0, "f": 0, "note": ""}, {"t": "2026-12-11 21:21:19", "n": 191, "s": "PASS", "ok": 116, "w": 2, "f": 0, "note": "未结 1 条（已归档 11）：数据缺失/存在团数据缺失(待处理)"}, {"t": "2026-12-11 21:20:44", "n": 190, "s": "PASS", "ok": 116, "w": 2, "f": 0, "note": "未结 1 条（已归档 11）：数据缺失/存在团数据缺失(待处理)"}, {"t": "2026-12-11 21:20:30", "n": 189, "s": "PASS", "ok": 116, "w": 2, "f": 0, "note": "未结 2 条（已归档 10）：数据缺失/存在团数据缺失(待处理)、申请收录艺人 / 团体/Cortis(待处理)"}, {"t": "2026-12-11 21:19:18", "n": 188, "s": "PASS", "ok": 116, "w": 2, "f": 0, "note": "未结 2 条（已归档 10）：数据缺失/存在团数据缺失(待处理)、申请收录艺人 / 团体/Cortis(待处理)"}, {"t": "2026-12-11 21:17:43", "n": 187, "s": "PASS", "ok": 116, "w": 2, "f": 0, "note": "未结 2 条（已归档 10）：数据缺失/存在团数据缺失(待处理)、申请收录艺人 / 团体/Cortis(待处理)"}, {"t": "2026-12-11 21:11:16", "n": 186, "s": "PASS", "ok": 115, "w": 1, "f": 0, "note": "上报通道不可达 HTTPError"}, {"t": "2026-12-11 21:10:14", "n": 185, "s": "PASS", "ok": 116, "w": 0, "f": 0, "note": ""}];
   const box = document.getElementById('clog'), body = document.getElementById('clogBody');
   const TODAY = new Date().toLocaleDateString('sv-SE');
