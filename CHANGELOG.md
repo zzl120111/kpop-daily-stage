@@ -1,3 +1,7 @@
+## 13.1.1 — 2026-12-11 23:16:41
+
+- [数据] 12-11 收盘：Melon/Bugs/FLO/VIBE/Circle 国内一位均为 Meomureu《꿈꾸던 어른이 되었나요?》，Apple Music KR 与 Spotify KR 一位为 ILLIT《체포하겠어》；Melon TOP100 在榜署名 63 → 66，新进 JENNIE、HUNTR/X 等，退出 KIMA。
+- [勘误] Genie 桌面/移动双链路均 503，抓取状态标红，不沿用昨日数值；当日新闻 13 条（A 档 9、B 档 4），含 NMIXX Billboard 年度百佳、ENHYPEN《FEVER》Spotify 5 亿。
 ## 13.1.0 — 2026-12-11 22:31:46
 - [数据] data 26.12.11(123) 资料库更新：v1 全量发布（bio 489 · prof 510 · ex 86 · memx 98 · bk 84 · naver 365 · membk 221 · mchg 3 · songs 2）；密文包 gzip 后加密，体积约为明文 1/4
 
