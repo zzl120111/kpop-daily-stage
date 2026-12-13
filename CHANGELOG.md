@@ -1,4 +1,13 @@
+## 13.3.17 — 2026-12-14 05:52:00
+- [资料校验] 12 小时资料轮：NAVER 人物卡 saved 334 / fields 179 → mem_gen 重建 {'ok':163,'bad':0,'nogroup':2}，成员 203→202。
+- [勘误] BESTie 的 Dahye 条目整条错配（本名/外文名/lead 全被填成姜蕙连）：改回 송다혜（宋多惠），外文名 송다혜 Song Dahye，补出生地仁川广域市、1993-06-12、主Rapper·主领舞、2017-09-05 退出；来源维基／豆瓣／namu 三源一致。
+- [去重] 崔政勋存在 @jannabi 与 @잔나비 两条完全重复记录（且 fix 段把已 drop 的条目又加回，长期未生效）：清理 fix 冲突项并 drop @잔나비，jannabi 保留 2 人（崔政勋、金度亨）。
+- [核对] 四类校验全清：id 重复 0、同团同名 0、本名/外文名缺失 0、外文名混中文 0；9 条「中文在前」均为中国籍（王嘉尔、宋雨琦、张艺兴等），符合既定口径不改。
+- [资料库] v4 密文发布（membk 220、bio 489、prof 510），data 26.12.14(1)，index 已指向 artists-20261214-054925.enc。
+- [构建] 展示日仍为 2026-12-13（12-14 仅有榜单数据、日报未出，新闻与 MV 为空），页面 622.3 KB、yt 15 / matrix 40 / news 14。
+
 ## 13.3.16 — 2026-12-13 23:45:00
+- [数据] data 26.12.14(1) 资料库更新：v4 全量发布（bio 489 · prof 510 · ex 86 · memx 98 · bk 84 · naver 365 · membk 220 · mchg 3 · songs 2）；密文包 gzip 后加密，体积约为明文 1/4
 
 - 12-13 日报落地：七平台 12/12 成功（Melon 桌面、Genie 桌面、Bugs 移动、FLO·VIBE API、Spotify KR/Global kworb、Apple KR RSS、YouTube 亚洲实时、Circle W49）；抓取成功率 12/12。
 - 一位口径：Melon/Genie/Bugs/FLO/VIBE 五榜仍为 머무르《꿈꾸던 어른이 되었나요?》；Spotify KR 与 Apple Music KR 为 ILLIT《체포하겠어》；Spotify Global 为 Wham!《Last Christmas》；Circle 49 周国内 머무르、全球《Die With A Smile》。
