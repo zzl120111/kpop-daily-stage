@@ -1,3 +1,9 @@
+## 13.3.14 — 2026-12-13 10:21:48
+
+- 勘误：Danielle 的「所属组合」由 NewJeans 更正为 NewJeans（2025 年合约终止，已退出），依据 ADOR 2026-12-08 声明及 Korea Times、CNA、Complex、detikcom 四源交叉。
+- 多源 AI 线索层第 2 轮：线索累计 6 条（已采纳 3 / 已核无需改 1 / 待确认 2）；新增 NMIXX《Winter Special Album》JYP 官方公告、EXO-KASE 小分队（KAI·世勋，2026-12-01 首张迷你专辑）两条待确认线索。
+- 仅改 baike/member_fix.json 的 fix 段，members.json 由 mem_gen 重建，未动人工勘误。
+
 ## 13.3.13 — 2026-12-13 09:28:22
 
 - 新增多源 AI 校验层（health/ai_leads.json + health/ai_leads.py），首轮 4 条线索：已采纳 2、已核无需改 1、待确认不落库 1，均附 ≥2 条独立来源。
