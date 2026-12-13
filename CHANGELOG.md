@@ -1,3 +1,12 @@
+## 13.3.16 — 2026-12-13 23:45:00
+
+- 12-13 日报落地：七平台 12/12 成功（Melon 桌面、Genie 桌面、Bugs 移动、FLO·VIBE API、Spotify KR/Global kworb、Apple KR RSS、YouTube 亚洲实时、Circle W49）；抓取成功率 12/12。
+- 一位口径：Melon/Genie/Bugs/FLO/VIBE 五榜仍为 머무르《꿈꾸던 어른이 되었나요?》；Spotify KR 与 Apple Music KR 为 ILLIT《체포하겠어》；Spotify Global 为 Wham!《Last Christmas》；Circle 49 周国内 머무르、全球《Die With A Smile》。
+- 在榜组合数：七榜去重艺人 262 组，与 12-12 持平（换手集中在 10–30 位，前九位未动）。
+- 新闻 14 条（A 12 / B 2）：BTS 双巡演年榜、陆星材《발걸음》、ENHYPEN 日本第 18 个金唱片、ENHYPEN 重返 Billboard 200 #172、IU 正规六辑《stranger》预告、IVE《REVIVE+》入选 Billboard 年度 25 选、NewJeans 84 亿流媒体、DK《채로》、文星伊生日企划、Music Bank 东京第二夜、Spotify 韩国年终、今日日榜、tripleS Aura、ZEROBASEONE 定档。
+- 日期口径勘误：Melon 页面自带日期在 KST 00:10 滚到 2026-12-14，但行内容与 12-12 快照明显错位（第 8–20 位大洗牌），确认为新结算数据而非代理缓存；页面标注数据日 2026-12-13。
+- 无成员库改动，`baike/member_fix.json` 人工勘误未触碰。
+
 ## 13.3.15 — 2026-12-13 17:52:53
 
 - 12 小时资料校验：NAVER 人物卡 saved 334 / fields 179，mem_gen 重建 ok 163 / bad 0 / nogroup 2，总 203 人。
