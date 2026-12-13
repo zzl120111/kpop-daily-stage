@@ -1,3 +1,10 @@
+## 13.3.15 — 2026-12-13 17:52:53
+
+- 12 小时资料校验：NAVER 人物卡 saved 334 / fields 179，mem_gen 重建 ok 163 / bad 0 / nogroup 2，总 203 人。
+- 四类核查全清：同团同名重复 0、id 重复 0、本名或外文名缺失 0、外文名混中文 0；空值或异常标记 0。
+- 勘误：组内「所属组合」写法统一——BTS 组内「防弹少年团」统一为 BTS（5 人）、AKMU 组内「乐童音乐家」统一为 AKMU、GOT7 组内小写与逗号写法统一（got7→GOT7、逗号→顿号）、TOMORROW X TOGETHER 组内大小写统一。
+- fix 段 131→139 条，仅经 baike/member_fix.json 写入，未直接改 members.json，未覆盖人工勘误。
+
 ## 13.3.14 — 2026-12-13 10:21:48
 
 - 勘误：Danielle 的「所属组合」由 NewJeans 更正为 NewJeans（2025 年合约终止，已退出），依据 ADOR 2026-12-08 声明及 Korea Times、CNA、Complex、detikcom 四源交叉。
