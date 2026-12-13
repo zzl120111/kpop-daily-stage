@@ -1,3 +1,7 @@
+## 13.3.19 — 2026-12-14 07:53:43
+
+- [巡检] `check_health.py` 日志补记 WARN 明细行（原仅落 FAIL/REPORT/OK），SUMMARY 前可逐条定位告警；本轮 `report:源 上报通道不可达 HTTPError` 为 ntfy 瞬时抖动（复测 200 可达、缓存为空），属已知偶发，不判失败
+
 ## 13.3.18 — 2026-12-14 06:25:17
 
 - [巡检] `livecheck.volume()` 增加有据降量白名单 `health/volume_allow.json`：已确认的主动纠错（如崔政勋 @잔나비 与 @jannabi 同一人去重 203→202）不再判为掉量 FAIL，改记为「已说明」；仅当跌破白名单目标值时才报掉量
