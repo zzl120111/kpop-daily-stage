@@ -1,3 +1,10 @@
+## 13.3.13 — 2026-12-13 09:28:22
+
+- 新增多源 AI 校验层（health/ai_leads.json + health/ai_leads.py），首轮 4 条线索：已采纳 2、已核无需改 1、待确认不落库 1，均附 ≥2 条独立来源。
+- 勘误①：i-dle 官方 2025-05-01 由 (G)I-DLE 更名，叶舒华、Minnie 的「所属组合」同步为 i-dle。
+- 勘误②：NewJeans 官方口径回归 NewJeans，姜谐潾、李惠仁的「所属组合」由 njz 更正为 NewJeans。
+- 仅改 baike/member_fix.json 的 fix 段（131 条），members.json 由 mem_gen 重建，未动人工勘误。
+
 ## 13.3.12 — 2026-12-13 05:48:34
 
 - 资料 12 小时校验：NAVER 人物卡 334 条命中、成员库重建 ok 163 / bad 0 / nogroup 2（203 人）。
