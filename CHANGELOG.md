@@ -1,3 +1,9 @@
+## 20.2.0.0 — 2026-12-15 20:56:44
+- 新增 health/entity_index.py：四类实体（团体 125 / 成员 202 / 艺人 510 / 人物卡 335）统一索引 1172 条，输出 data/index/entities.json + stats.json + logs/index 快照
+- 关系图谱：公司—团体—成员三层 500 节点 / 597 边，枢纽 Top12（I.O.I、IZ*ONE、EXO 等）
+- 榜单热度：近 5 个快照日 × 9 平台名次加权（Melon 1.0 / Genie .8 / Bugs .7 / FLO .6 / VIBE .5 / Apple .6 / Circle .7 / Spotify .7/.5），当日榜首折算 100，覆盖 523 个实体
+- 页面新增「全域索引」：#index 分区含四指标卡、类型分布、热度折线（单线聚焦 + 内嵌数值标签）、今日热度榜、图谱枢纽
+- 巡检新增 index 层：脚本退出码、stats 结构、图谱节点、趋势空值告警
 ## 20.1.0.0 — 2026-12-15 20:02:32
 - 第 2 步四层资料库底座落地：新增字段目录 schema_v2.json、六级信源权重 source_weights.json（官方 100 / 榜单 95 / 韩媒 80 / 娱乐 65 / 垂媒 50 / 自媒体 30）
 - 新增 health/quality_audit.py：统计实体核心字段完整率、溯源等级分布、缺失 Top12、待复核数，产出 data/quality.json 与 logs/quality/<日期>.json
