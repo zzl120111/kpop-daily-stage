@@ -1,3 +1,9 @@
+## 21.0.1 — 2026-12-17 23:22:30
+
+- 12/17 日报数据更新：12 平台全部取数成功（Melon/Genie/Bugs/FLO/VIBE/Spotify KR·Global/Apple KR/YouTube/Circle KR·Global），MV 候选 11 支，LISA《SaWaDiKa》单日 111.5 万居首。
+- 新闻 16 条（A 档 3 条双源核验）：Stray Kids《SKZ-REPLAY 2026 Pt.2》发行；《Love Is Blind》登顶 Billboard 数字曲销榜；Circle W50 BESTie 四连冠。
+- 无新增勘误，人工勘误 member_fix.json 未改动。
+
 ## 21.0.0 — 2026-12-17 18:16:34
 
 - 新闻热度改为跨 24h 滚动口径：以当日最后一则新闻为锚点，纳入前一日条目，按半衰期 12h 指数衰减（下限 0.4），窗口外条目不计分；榜面新增「N h 前 ×衰减系数」与原分对照。
