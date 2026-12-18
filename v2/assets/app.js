@@ -7,13 +7,41 @@ const metricLabel=m=>({rank:"排名",views:"每日播放量",cumulative_streams:
 const escapeHtml=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function setStatus(t,ok=false){$("#connection-label").textContent=t;$(".pulse").style.background=ok?"var(--green)":"var(--yellow)";}
 async function getJson(url){const r=await fetch(url,{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status+" "+url);return r.json();}
-async function refresh(){setStatus("正在读取清单");try{const [daily,artist,policy,platforms,sources,obsManifest]=await Promise.all([getJson(DATA_BASE+"/index.json"),getJson(DATA_BASE+"/db/index.json"),getJson(DATA_BASE+"/schemas/generation-policy.json"),getJson(DATA_BASE+"/registries/platforms.json"),getJson(DATA_BASE+"/registries/sources.json"),getJson(DATA_BASE+"/observations/index.json")]);state.manifest=daily;state.artistManifest=artist;state.policy=policy;state.registries={platforms,sources};state.obsManifest=obsManifest;state.chartLoaded=false;setStatus("数据中心已连接",true);const notice=$("#system-notice");notice.innerHTML="<b>数据中心已连接</b><span>艺人资料库可直接在本页面解密；无需上传明文 JSON 或配置密钥服务。</span>";render();loadSocialData();}catch(e){setStatus("数据中心连接失败");$("#system-notice").innerHTML="<b>连接失败</b><span>"+escapeHtml(e.message)+"。当前不展示伪造数据，请检查数据仓库公开读取权限。</span>";}}
+async function refresh(){
+ setStatus("正在读取数据索引");
+ try{
+  const [daily,artist,policy,platforms,sources,obsManifest]=await Promise.all([
+   getJson(DATA_BASE+"/index.json"),
+   getJson(DATA_BASE+"/db/index.json"),
+   getJson(DATA_BASE+"/schemas/generation-policy.json"),
+   getJson(DATA_BASE+"/registries/platforms.json"),
+   getJson(DATA_BASE+"/registries/sources.json"),
+   getJson(DATA_BASE+"/observations/index.json")
+  ]);
+  state.manifest=daily;state.artistManifest=artist;state.policy=policy;
+  state.registries={platforms,sources};state.obsManifest=obsManifest;state.chartLoaded=false;
+  const [library,meta]=await Promise.allSettled([
+   getJson(DATA_BASE+"/public/artist-library.json"),
+   getJson(DATA_BASE+"/public/artist-library-manifest.json")
+  ]);
+  state.db=library.status==="fulfilled"?library.value:null;
+  state.publicMeta=meta.status==="fulfilled"?meta.value:null;
+  state.groups=state.db?loadGroups(state.db):[];
+  setStatus("数据中心已连接",true);
+  $("#system-notice").innerHTML=state.db
+   ?"<b>数据中心与公开艺人资料库已连接</b><span>日报索引、历史观测和公开艺人资料均已读取。</span>"
+   :"<b>历史观测数据已连接；艺人资料库发布副本暂缺</b><span>音源排名、播放量、社交和新闻数据继续正常读取。艺人加密库索引已读取，但公开展示 JSON 尚未发布；此项不会阻断其他数据模块。</span>";
+  render();loadSocialData();
+ }catch(e){
+  setStatus("数据中心连接失败");
+  $("#system-notice").innerHTML="<b>数据索引读取失败</b><span>"+escapeHtml(e.message)+"。请检查数据仓库公开读取权限。</span>";
+  render();
+ }
+}
 function groupType(rec){const t=String(rec.type||"").toLowerCase();if(/个人|solo|歌手/.test(t)&&!/组合|团体/.test(t))return false;if(/多团体|厂牌|label/.test(t))return false;if(/团|组合|乐队|group|band|duo|企划/.test(t))return true;const m=String(rec.mem||rec.members||"").split(/[、·,，/\s]+/).filter(Boolean);return m.length>=2;}
 function getDebut(rec){const v=String(rec.deb||rec.debut||rec.official_debut_date||"").trim();const m=v.match(/(19|20)\d{2}/);return m?{year:Number(m[0]),raw:v,precision:/^\d{4}$/.test(v)?"year":/\d{4}[-/.年]\d{1,2}/.test(v)?"month-or-better":"partial"}:null;}
 function gen(rec){const d=getDebut(rec);if(!d)return {n:null,label:"待核实",status:"warn"};const g=(state.policy?.generations||[]).find(x=>x.start&&d.year>=Number(x.start.slice(0,4))&&(!x.end||d.year<=Number(x.end.slice(0,4))));if(!g)return {n:null,label:"待划分",status:"warn"};return {n:g.number,label:g.label_zh,precision:d.precision,status:d.precision==="year"?"warn":"ok"};}
 function loadGroups(db){const rows=[];const seen=new Set();for(const table of ["bk","prof"]){const obj=db?.[table];if(!obj||typeof obj!=="object")continue;for(const [key,rec] of Object.entries(obj)){if(!rec||typeof rec!=="object"||!groupType(rec))continue;const name=rec.zh||rec.name||key;const id=String(rec.id||key).toLowerCase();const dedup=table+":"+id;if(seen.has(dedup))continue;seen.add(dedup);rows.push({id,name,key,table,company:rec.co||"未记录",debut:rec.deb||"未记录",generation:gen(rec),type:rec.type||"团体",members:rec.mem||rec.members||""});}}return rows;}
-
-async function unlock(pass){const idx=state.artistManifest;if(!idx?.latest)throw new Error("资料库清单缺少 latest 文件");const filename=idx.latest;const response=await fetch(DATA_BASE+"/db/"+encodeURIComponent(filename),{cache:"no-store"});if(!response.ok)throw new Error("加密包读取失败：HTTP "+response.status);const bytes=new Uint8Array(await response.arrayBuffer());if(!["KPD1","KPD2"].includes(new TextDecoder().decode(bytes.slice(0,4))))throw new Error("未知加密包格式");const salt=Uint8Array.from(String(idx.salt).match(/../g)||[],x=>parseInt(x,16));const material=await crypto.subtle.importKey("raw",new TextEncoder().encode(pass),"PBKDF2",false,["deriveKey"]);const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:Number(idx.iter||200000),hash:"SHA-256"},material,{name:"AES-GCM",length:256},false,["decrypt"]);const aad=new TextEncoder().encode(filename.replace(/\.enc$/,""));const plain=await crypto.subtle.decrypt({name:"AES-GCM",iv:bytes.slice(20,32),additionalData:aad},key,bytes.slice(32));let payload=new Uint8Array(plain);if(payload[0]===0x1f&&payload[1]===0x8b){if(!("DecompressionStream" in window))throw new Error("浏览器不支持 gzip 解压");const stream=new Blob([payload]).stream().pipeThrough(new DecompressionStream("gzip"));payload=new Uint8Array(await new Response(stream).arrayBuffer());}const db=JSON.parse(new TextDecoder().decode(payload));if(!db||typeof db!=="object")throw new Error("解密结果不是有效资料库");return db;}
 
 function card(label,value,foot,accent=""){return '<article class="card"><div class="stat-label">'+label+'</div><div class="stat-value '+accent+'">'+value+'</div><div class="stat-foot">'+foot+'</div></article>';}
 function section(title,sub){return '<div class="section-head"><div><h2>'+title+'</h2><p>'+sub+'</p></div></div>';}
@@ -191,7 +219,4 @@ function render(){
 }
 document.querySelectorAll(".nav-item").forEach(b=>b.addEventListener("click",()=>{state.view=b.dataset.view;state.query="";$("#sidebar").classList.remove("open");render();}));
 $("#refresh").addEventListener("click",refresh);$("#mobile-menu").addEventListener("click",()=>$("#sidebar").classList.toggle("open"));
-const modal=$("#unlock-modal");function showModal(){modal.hidden=false;$("#passphrase").focus();}function hideModal(){modal.hidden=true;$("#passphrase").value="";$("#unlock-error").textContent="";}
-$("#unlock").addEventListener("click",showModal);$("#close-modal").addEventListener("click",hideModal);$("#cancel-unlock").addEventListener("click",hideModal);
-$("#confirm-unlock").addEventListener("click",async()=>{const pass=$("#passphrase").value;if(!pass){$("#unlock-error").textContent="请输入原资料库口令。";return;}const btn=$("#confirm-unlock");btn.disabled=true;btn.textContent="解密中…";try{const db=await unlock(pass);state.db=db;state.groups=loadGroups(db);hideModal();$("#unlock").textContent="资料库已解密";$("#unlock").classList.remove("primary");$("#unlock").classList.add("secondary");$("#system-notice").innerHTML="<b>艺人资料库解密成功</b><span>数据由当前浏览器直接解密原始加密包，未上传口令或明文数据库。</span>";render();}catch(e){$("#unlock-error").textContent="解密失败："+(e.name==="OperationError"?"口令不正确或加密包不匹配":e.message);}finally{btn.disabled=false;btn.textContent="开始解密";}});
 $("#today").textContent=new Intl.DateTimeFormat("zh-CN",{year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());refresh();
