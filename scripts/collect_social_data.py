@@ -63,13 +63,12 @@ def get_tiktok(token,accounts,days,limit,comment_limit,metrics,comments,errors):
                 for cm in page.get("data",{}).get("comments",[]):
                     comments.append(comment(a["entity_id"],"tiktok",vid,cm.get("id"),cm.get("text"),cm.get("create_time"),cm.get("like_count"),cm.get("reply_count"),"https://www.tiktok.com/@"+username+"/video/"+str(vid)))
         except Exception as exc: errors.append({"platform":"tiktok","entity_id":a["entity_id"],"error":str(exc)[:240]})
-def get_instagram(token,user_id,media_limit,metrics,comments,errors):
+def get_instagram(token,user_id,entity,media_limit,metrics,comments,errors):
     version=os.getenv("META_GRAPH_API_VERSION","v27.0")
     base="https://graph.facebook.com/"+version
     try:
         profile=req_json(base+"/"+urllib.parse.quote(user_id)+"?"+urllib.parse.urlencode({"fields":"username,followers_count,media_count","access_token":token}))
         uname=profile.get("username","authorized_account")
-        entity="social:instagram-authorized:"+user_id
         src="https://www.instagram.com/"+uname+"/"
         row=metric(entity,"instagram","followers",profile.get("followers_count"),src,"Meta Instagram Graph API")
         if row: metrics.append(row)
@@ -86,7 +85,7 @@ def get_instagram(token,user_id,media_limit,metrics,comments,errors):
                     comments.append(comment(entity,"instagram",mid,cm.get("id"),cm.get("text"),cm.get("timestamp"),cm.get("like_count"),0,post.get("permalink",src)))
             except Exception as exc: errors.append({"platform":"instagram_comments","content_id":mid,"error":str(exc)[:200]})
     except Exception as exc: errors.append({"platform":"instagram","error":str(exc)[:240]})
-def get_youtube(api_key,video_ids,metrics,comments,errors):
+def get_youtube(api_key,video_ids,video_map,metrics,comments,errors):
     for vid in video_ids:
         try:
             url="https://www.googleapis.com/youtube/v3/commentThreads?"+urllib.parse.urlencode({"part":"snippet,replies","videoId":vid,"maxResults":100,"order":"relevance","textFormat":"plainText","key":api_key})
@@ -94,7 +93,9 @@ def get_youtube(api_key,video_ids,metrics,comments,errors):
             source="https://www.youtube.com/watch?v="+vid
             for item in data.get("items",[]):
                 sn=item.get("snippet",{}); top=sn.get("topLevelComment",{}); cs=top.get("snippet",{})
-                comments.append(comment("social:youtube-video:"+vid,"youtube",vid,top.get("id"),cs.get("textDisplay"),cs.get("publishedAt"),cs.get("likeCount"),sn.get("totalReplyCount"),source))
+                entity=video_map.get(vid)
+            if entity:
+                comments.append(comment(entity,"youtube",vid,top.get("id"),cs.get("textDisplay"),cs.get("publishedAt"),cs.get("likeCount"),sn.get("totalReplyCount"),source))
         except Exception as exc: errors.append({"platform":"youtube_comments","video_id":vid,"error":str(exc)[:240]})
 def main():
     targets=json.loads((SOCIAL/"targets.json").read_text(encoding="utf-8"))
@@ -105,10 +106,11 @@ def main():
         get_tiktok(tt,accounts,int(targets["tiktok_days"]),int(targets["tiktok_max_videos_per_account"]),int(targets["comment_limit_per_video"]),metrics,comments,errors); readiness.append("TikTok Research API attempted")
     else: readiness.append("TikTok skipped: approved Research API token not configured")
     mt=os.getenv("META_ACCESS_TOKEN"); mi=os.getenv("META_IG_USER_ID")
-    if mt and mi: get_instagram(mt,mi,int(targets["instagram_media_limit"]),metrics,comments,errors); readiness.append("Instagram Graph API attempted for the authorized professional account only")
-    else: readiness.append("Instagram skipped: META_ACCESS_TOKEN / META_IG_USER_ID not configured")
+    me=os.getenv("META_IG_ENTITY_ID")
+    if mt and mi and me and any(x["entity_id"]==me for x in accounts): get_instagram(mt,mi,me,int(targets["instagram_media_limit"]),metrics,comments,errors); readiness.append("Instagram Graph API attempted for the authorized professional account only")
+    else: readiness.append("Instagram skipped: META_ACCESS_TOKEN / META_IG_USER_ID / META_IG_ENTITY_ID (canonical Stage entity) not configured")
     yt=os.getenv("YOUTUBE_API_KEY")
-    if yt: get_youtube(yt,targets.get("youtube_video_ids",[]),metrics,comments,errors); readiness.append("YouTube public comments API attempted")
+    if yt: get_youtube(yt,targets.get("youtube_video_ids",[]),targets.get("youtube_video_map",{}),metrics,comments,errors); readiness.append("YouTube public comments API attempted")
     else: readiness.append("YouTube skipped: YOUTUBE_API_KEY not configured")
     payload={"schema_version":1,"generated_at":NOW.isoformat(timespec="seconds"),"timezone":"UTC","metrics":metrics,"comments":comments,"errors":errors,"readiness":readiness,
              "privacy":"Commenter usernames/profile URLs are never stored; only public comment text excerpts and source links are retained."}
