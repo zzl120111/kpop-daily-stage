@@ -1,0 +1,31 @@
+name: Stage social collection
+on:
+  schedule:
+    - cron: "30 15 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect from authorized official APIs
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_IG_ENTITY_ID: ${{ secrets.META_IG_ENTITY_ID }}
+          META_GRAPH_API_VERSION: ${{ vars.META_GRAPH_API_VERSION }}
+          TIKTOK_RESEARCH_TOKEN: ${{ secrets.TIKTOK_RESEARCH_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python scripts/collect_social_data.py
+      - name: Save private Stage collection artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage-social-collection-${{ github.run_id }}
+          path: social/collected/*.json
+          if-no-files-found: error
+          retention-days: 14
