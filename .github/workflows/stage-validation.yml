@@ -3,7 +3,7 @@ on:
   pull_request:
     paths: ["v2/**", ".github/workflows/stage-validation.yml"]
   push:
-    branches: [rebuild/2026-12-18]
+    branches: [main, rebuild/2026-12-18]
     paths: ["v2/**", ".github/workflows/stage-validation.yml"]
 permissions:
   contents: read
