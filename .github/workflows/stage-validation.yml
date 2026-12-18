@@ -1,0 +1,19 @@
+name: Stage preview validation
+on:
+  pull_request:
+    paths: ["v2/**", ".github/workflows/stage-validation.yml"]
+  push:
+    branches: [rebuild/2026-12-18]
+    paths: ["v2/**", ".github/workflows/stage-validation.yml"]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node --check v2/assets/app.js
+      - run: test -s v2/index.html && test -s v2/assets/app.css && test -s v2/assets/app.js
