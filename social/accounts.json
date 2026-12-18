@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-18",
-  "count": 58,
+  "count": 60,
   "records": [
     {
       "entity_id": "social:bts",
@@ -935,7 +935,37 @@
       },
       "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
       "candidate_handle": "wjsn_cosmic"
+    },
+    {
+      "entity_id": "social:katseye",
+      "display_name": "KATSEYE",
+      "entity_type": "group",
+      "generation": null,
+      "agency": null,
+      "platforms": {},
+      "candidate_handle": null,
+      "source": {
+        "url": "https://zzl120111.github.io/kpop-daily-stage/",
+        "method": "Artist identity observed in the Stage official-MV daily dataset; social accounts not yet verified.",
+        "checked_at": "2026-12-18"
+      },
+      "notes": "Entity included for YouTube MV comment attribution; social profile mapping pending."
+    },
+    {
+      "entity_id": "social:a2o-lite",
+      "display_name": "A2O LITE",
+      "entity_type": "group",
+      "generation": null,
+      "agency": null,
+      "platforms": {},
+      "candidate_handle": null,
+      "source": {
+        "url": "https://zzl120111.github.io/kpop-daily-stage/",
+        "method": "Artist identity observed in the Stage official-MV daily dataset; social accounts not yet verified.",
+        "checked_at": "2026-12-18"
+      },
+      "notes": "Entity included for YouTube MV comment attribution; social profile mapping pending."
     }
   ],
-  "notes": "58 K-pop artist/group identities imported. Only BLACKPINK, BTS and TWICE have platform-specific handles verified from individual profile pages; remaining directory handles are candidates pending per-platform verification."
+  "notes": "60 K-pop artist/group identities imported. Only BLACKPINK, BTS and TWICE have platform-specific handles verified from individual profile pages; remaining directory handles are candidates pending per-platform verification. KATSEYE and A2O LITE are added from Stage's official-MV dataset for comment attribution."
 }
