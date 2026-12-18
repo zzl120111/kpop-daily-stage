@@ -10,18 +10,34 @@
       "generation": null,
       "agency": null,
       "platforms": {
-        "tiktok": {
+        "instagram": {
           "handle": "bts.bighitofficial",
-          "url": "https://www.tiktok.com/@bts.bighitofficial",
+          "url": "https://www.instagram.com/bts.bighitofficial/",
+          "verification": "directory_verified"
+        },
+        "tiktok": {
+          "handle": "bts_official_bighit",
+          "url": "https://www.tiktok.com/@bts_official_bighit",
+          "verification": "directory_verified"
+        },
+        "x": {
+          "handle": "bts_bighit",
+          "url": "https://x.com/bts_bighit",
+          "verification": "directory_verified"
+        },
+        "youtube": {
+          "handle": "BANGTANTV",
+          "url": "https://www.youtube.com/@BANGTANTV",
           "verification": "directory_verified"
         }
       },
       "source": {
-        "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
-        "checked_at": "2026-12-13"
+        "url": "https://handledex.com/en/person/bts/",
+        "method": "Platform-specific handles cross-checked on profile page; profile states verification against official artist/agency/label sources.",
+        "checked_at": "2026-12-12"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": null
     },
     {
       "entity_id": "social:blackpink",
@@ -30,18 +46,34 @@
       "generation": null,
       "agency": null,
       "platforms": {
-        "tiktok": {
+        "instagram": {
           "handle": "blackpinkofficial",
-          "url": "https://www.tiktok.com/@blackpinkofficial",
+          "url": "https://www.instagram.com/blackpinkofficial/",
+          "verification": "directory_verified"
+        },
+        "tiktok": {
+          "handle": "bp_tiktok",
+          "url": "https://www.tiktok.com/@bp_tiktok",
+          "verification": "directory_verified"
+        },
+        "x": {
+          "handle": "BLACKPINK",
+          "url": "https://x.com/BLACKPINK",
+          "verification": "directory_verified"
+        },
+        "youtube": {
+          "handle": "BLACKPINK",
+          "url": "https://www.youtube.com/@BLACKPINK",
           "verification": "directory_verified"
         }
       },
       "source": {
-        "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
-        "checked_at": "2026-12-13"
+        "url": "https://handledex.com/en/person/blackpink/",
+        "method": "Platform-specific handles cross-checked on profile page; profile states verification against official artist/agency/label sources.",
+        "checked_at": "2026-11-26"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": null
     },
     {
       "entity_id": "social:ros",
@@ -49,19 +81,14 @@
       "entity_type": "solo",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "roses_are_rosie",
-          "url": "https://www.tiktok.com/@roses_are_rosie",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "roses_are_rosie"
     },
     {
       "entity_id": "social:lisa",
@@ -69,19 +96,14 @@
       "entity_type": "solo",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "lalalalisa_m",
-          "url": "https://www.tiktok.com/@lalalalisa_m",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "lalalalisa_m"
     },
     {
       "entity_id": "social:jennie",
@@ -89,19 +111,14 @@
       "entity_type": "solo",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "jennierubyjane",
-          "url": "https://www.tiktok.com/@jennierubyjane",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "jennierubyjane"
     },
     {
       "entity_id": "social:stray-kids",
@@ -109,19 +126,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "realstraykids",
-          "url": "https://www.tiktok.com/@realstraykids",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "realstraykids"
     },
     {
       "entity_id": "social:jisoo",
@@ -129,19 +141,14 @@
       "entity_type": "solo",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "sooyaaa__",
-          "url": "https://www.tiktok.com/@sooyaaa__",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "sooyaaa__"
     },
     {
       "entity_id": "social:twice",
@@ -150,18 +157,34 @@
       "generation": null,
       "agency": null,
       "platforms": {
-        "tiktok": {
+        "instagram": {
           "handle": "twicetagram",
-          "url": "https://www.tiktok.com/@twicetagram",
+          "url": "https://www.instagram.com/twicetagram/",
+          "verification": "directory_verified"
+        },
+        "tiktok": {
+          "handle": "twice_tiktok_official",
+          "url": "https://www.tiktok.com/@twice_tiktok_official",
+          "verification": "directory_verified"
+        },
+        "x": {
+          "handle": "JYPETWICE",
+          "url": "https://x.com/JYPETWICE",
+          "verification": "directory_verified"
+        },
+        "youtube": {
+          "handle": "TWICE",
+          "url": "https://www.youtube.com/@TWICE",
           "verification": "directory_verified"
         }
       },
       "source": {
-        "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
-        "checked_at": "2026-12-13"
+        "url": "https://handledex.com/en/person/twice/",
+        "method": "Platform-specific handles cross-checked on profile page; profile states verification against official artist/agency/label sources.",
+        "checked_at": "2026-11-26"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": null
     },
     {
       "entity_id": "social:enhypen",
@@ -169,19 +192,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "enhypen",
-          "url": "https://www.tiktok.com/@enhypen",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "enhypen"
     },
     {
       "entity_id": "social:j-hope",
@@ -189,19 +207,14 @@
       "entity_type": "solo",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "uarmyhope",
-          "url": "https://www.tiktok.com/@uarmyhope",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "uarmyhope"
     },
     {
       "entity_id": "social:v",
@@ -209,19 +222,14 @@
       "entity_type": "solo",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "thv",
-          "url": "https://www.tiktok.com/@thv",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "thv"
     },
     {
       "entity_id": "social:tomorrow-x-together",
@@ -229,19 +237,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "txt_bighit",
-          "url": "https://www.tiktok.com/@txt_bighit",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "txt_bighit"
     },
     {
       "entity_id": "social:seventeen",
@@ -249,19 +252,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "saythename_17",
-          "url": "https://www.tiktok.com/@saythename_17",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "saythename_17"
     },
     {
       "entity_id": "social:jung-kook",
@@ -269,19 +267,14 @@
       "entity_type": "solo",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "mnijungkook",
-          "url": "https://www.tiktok.com/@mnijungkook",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "mnijungkook"
     },
     {
       "entity_id": "social:itzy",
@@ -289,19 +282,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "itzy.all.in.us",
-          "url": "https://www.tiktok.com/@itzy.all.in.us",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "itzy.all.in.us"
     },
     {
       "entity_id": "social:aespa",
@@ -309,19 +297,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "aespa_official",
-          "url": "https://www.tiktok.com/@aespa_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "aespa_official"
     },
     {
       "entity_id": "social:cortis",
@@ -329,19 +312,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "cortis",
-          "url": "https://www.tiktok.com/@cortis",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "cortis"
     },
     {
       "entity_id": "social:babymonster",
@@ -349,19 +327,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "babymonster_ygofficial",
-          "url": "https://www.tiktok.com/@babymonster_ygofficial",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "babymonster_ygofficial"
     },
     {
       "entity_id": "social:newjeans",
@@ -369,19 +342,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "newjeans_official",
-          "url": "https://www.tiktok.com/@newjeans_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "newjeans_official"
     },
     {
       "entity_id": "social:le-sserafim",
@@ -389,19 +357,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "le_sserafim",
-          "url": "https://www.tiktok.com/@le_sserafim",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "le_sserafim"
     },
     {
       "entity_id": "social:i-dle",
@@ -409,19 +372,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "i_dle_official",
-          "url": "https://www.tiktok.com/@i_dle_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "i_dle_official"
     },
     {
       "entity_id": "social:ateez",
@@ -429,19 +387,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "ateez_official_",
-          "url": "https://www.tiktok.com/@ateez_official_",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "ateez_official_"
     },
     {
       "entity_id": "social:nct-127",
@@ -449,19 +402,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "nct127",
-          "url": "https://www.tiktok.com/@nct127",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "nct127"
     },
     {
       "entity_id": "social:jeon-somi",
@@ -469,19 +417,14 @@
       "entity_type": "solo",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "somsomi0309",
-          "url": "https://www.tiktok.com/@somsomi0309",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "somsomi0309"
     },
     {
       "entity_id": "social:ive",
@@ -489,19 +432,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "IVEstarship",
-          "url": "https://www.tiktok.com/@IVEstarship",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "IVEstarship"
     },
     {
       "entity_id": "social:hearts2hearts",
@@ -509,19 +447,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "hearts2hearts",
-          "url": "https://www.tiktok.com/@hearts2hearts",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "hearts2hearts"
     },
     {
       "entity_id": "social:nmixx",
@@ -529,19 +462,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "nmixx_official",
-          "url": "https://www.tiktok.com/@nmixx_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "nmixx_official"
     },
     {
       "entity_id": "social:treasure",
@@ -549,19 +477,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "yg_treasure_official",
-          "url": "https://www.tiktok.com/@yg_treasure_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "yg_treasure_official"
     },
     {
       "entity_id": "social:red-velvet",
@@ -569,19 +492,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "redvelvet.smtown",
-          "url": "https://www.tiktok.com/@redvelvet.smtown",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "redvelvet.smtown"
     },
     {
       "entity_id": "social:mamamoo",
@@ -589,19 +507,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "mamamoo_official",
-          "url": "https://www.tiktok.com/@mamamoo_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "mamamoo_official"
     },
     {
       "entity_id": "social:wayv",
@@ -609,19 +522,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "wayvofficial",
-          "url": "https://www.tiktok.com/@wayvofficial",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "wayvofficial"
     },
     {
       "entity_id": "social:monsta-x",
@@ -629,19 +537,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "official_monsta_x",
-          "url": "https://www.tiktok.com/@official_monsta_x",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "official_monsta_x"
     },
     {
       "entity_id": "social:meovv",
@@ -649,19 +552,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "meovv",
-          "url": "https://www.tiktok.com/@meovv",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "meovv"
     },
     {
       "entity_id": "social:p1harmony",
@@ -669,19 +567,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "p1h_official",
-          "url": "https://www.tiktok.com/@p1h_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "p1h_official"
     },
     {
       "entity_id": "social:riize",
@@ -689,19 +582,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "riize_official",
-          "url": "https://www.tiktok.com/@riize_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "riize_official"
     },
     {
       "entity_id": "social:girls-generation",
@@ -709,19 +597,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "girlsgeneration",
-          "url": "https://www.tiktok.com/@girlsgeneration",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "girlsgeneration"
     },
     {
       "entity_id": "social:shinee",
@@ -729,19 +612,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "shinee",
-          "url": "https://www.tiktok.com/@shinee",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "shinee"
     },
     {
       "entity_id": "social:xlov",
@@ -749,19 +627,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "xlov_official",
-          "url": "https://www.tiktok.com/@xlov_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "xlov_official"
     },
     {
       "entity_id": "social:super-junior",
@@ -769,19 +642,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "superjunior",
-          "url": "https://www.tiktok.com/@superjunior",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "superjunior"
     },
     {
       "entity_id": "social:allday-project",
@@ -789,19 +657,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "allday_project",
-          "url": "https://www.tiktok.com/@allday_project",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "allday_project"
     },
     {
       "entity_id": "social:cravity",
@@ -809,19 +672,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "cravity_official",
-          "url": "https://www.tiktok.com/@cravity_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "cravity_official"
     },
     {
       "entity_id": "social:girlset",
@@ -829,19 +687,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "girlset",
-          "url": "https://www.tiktok.com/@girlset",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "girlset"
     },
     {
       "entity_id": "social:kiiikiii",
@@ -849,19 +702,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "kiiikiii.official",
-          "url": "https://www.tiktok.com/@kiiikiii.official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "kiiikiii.official"
     },
     {
       "entity_id": "social:kickflip",
@@ -869,19 +717,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "kickflip_jype",
-          "url": "https://www.tiktok.com/@kickflip_jype",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "kickflip_jype"
     },
     {
       "entity_id": "social:the-new-six-tnx",
@@ -889,19 +732,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "official.tnx",
-          "url": "https://www.tiktok.com/@official.tnx",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "official.tnx"
     },
     {
       "entity_id": "social:baby-dont-cry",
@@ -909,19 +747,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "babydontcry.offcl",
-          "url": "https://www.tiktok.com/@babydontcry.offcl",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "babydontcry.offcl"
     },
     {
       "entity_id": "social:me-i",
@@ -929,19 +762,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "official_me_i",
-          "url": "https://www.tiktok.com/@official_me_i",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "official_me_i"
     },
     {
       "entity_id": "social:lun8",
@@ -949,19 +777,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "lun8_official",
-          "url": "https://www.tiktok.com/@lun8_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "lun8_official"
     },
     {
       "entity_id": "social:sf9",
@@ -969,19 +792,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "sf9official",
-          "url": "https://www.tiktok.com/@sf9official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "sf9official"
     },
     {
       "entity_id": "social:tvxq",
@@ -989,19 +807,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "tvxq.official",
-          "url": "https://www.tiktok.com/@tvxq.official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "tvxq.official"
     },
     {
       "entity_id": "social:ampers-one",
@@ -1009,19 +822,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "ampersandone_official",
-          "url": "https://www.tiktok.com/@ampersandone_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "ampersandone_official"
     },
     {
       "entity_id": "social:idid",
@@ -1029,19 +837,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "idid_starship",
-          "url": "https://www.tiktok.com/@idid_starship",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "idid_starship"
     },
     {
       "entity_id": "social:onewe",
@@ -1049,19 +852,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "official_ONEWE",
-          "url": "https://www.tiktok.com/@official_ONEWE",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "official_ONEWE"
     },
     {
       "entity_id": "social:nowz",
@@ -1069,19 +867,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "nowz_official",
-          "url": "https://www.tiktok.com/@nowz_official",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "nowz_official"
     },
     {
       "entity_id": "social:n-flying",
@@ -1089,19 +882,14 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "letsroll_nf",
-          "url": "https://www.tiktok.com/@letsroll_nf",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "letsroll_nf"
     },
     {
       "entity_id": "social:big-naughty",
@@ -1109,19 +897,14 @@
       "entity_type": "solo",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "bignaughtyboi",
-          "url": "https://www.tiktok.com/@bignaughtyboi",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "bignaughtyboi"
     },
     {
       "entity_id": "social:crush",
@@ -1129,19 +912,14 @@
       "entity_type": "solo",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "crush9244",
-          "url": "https://www.tiktok.com/@crush9244",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "crush9244"
     },
     {
       "entity_id": "social:wjsn",
@@ -1149,19 +927,15 @@
       "entity_type": "group",
       "generation": null,
       "agency": null,
-      "platforms": {
-        "tiktok": {
-          "handle": "wjsn_cosmic",
-          "url": "https://www.tiktok.com/@wjsn_cosmic",
-          "verification": "directory_verified"
-        }
-      },
+      "platforms": {},
       "source": {
         "url": "https://handledex.com/en/category/idols/tiktok/",
-        "method": "Directory states each account was checked against an official artist, agency, label, team or organization source.",
+        "method": "Directory listing only; listed handle is retained as an unresolved candidate and is NOT assigned to any platform until its profile page is checked.",
         "checked_at": "2026-12-13"
       },
-      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation."
+      "notes": "Temporary social ID; map to canonical K-PULSE entity ID after identity reconciliation.",
+      "candidate_handle": "wjsn_cosmic"
     }
-  ]
+  ],
+  "notes": "58 K-pop artist/group identities imported. Only BLACKPINK, BTS and TWICE have platform-specific handles verified from individual profile pages; remaining directory handles are candidates pending per-platform verification."
 }
